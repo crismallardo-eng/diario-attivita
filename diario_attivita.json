@@ -29,7 +29,7 @@
           {"nome": "Catenacci/lucchetti", "fatto": false},
           {"nome": "Casco", "fatto": false},
           {"nome": "Specchietto", "fatto": false},
-          {"nome": "Giubbotto catarifrangente (per il buio, opzionale)", "fatto": false},
+          {"nome": "Giubbotto catarifrangente (per il buio)", "fatto": false},
           {"nome": "Cestino", "fatto": false}
         ]
       },
@@ -49,7 +49,7 @@
         "gruppo": "Scorte emergenza",
         "items": [
           {"nome": "Candele (per blackout)", "fatto": false},
-          {"nome": "Bottiglie d'acqua di scorta", "fatto": false}
+          {"nome": "Bottiglie d'acqua di scorta", "fatto": true, "data_fatto": "2026-12-04"}
         ]
       }
     ],
@@ -103,7 +103,7 @@
         "gruppo": "Cura personale",
         "items": [
           {"nome": "Tagliarsi i capelli", "fatto": false},
-          {"nome": "Rasarsi la schiena", "fatto": false}
+          {"nome": "Rasarsi la schiena", "fatto": true, "data_fatto": "2026-12-04"}
         ]
       },
       {
@@ -118,7 +118,7 @@
           {"nome": "Ritirare il Rosanta in farmacia", "fatto": true, "data_fatto": "2026-11-27"},
           {"nome": "Ritirare contanti (circa 250 €)", "fatto": false},
           {"nome": "Prenotare appuntamento al Comune per ristampa PIN/PUK della CIE (mia e della mia ragazza)", "fatto": true, "data_fatto": "2026-11-22"},
-          {"nome": "Anagrafe Parterre (Cubo 1 - Q2), lun 30/11 ore 10:20: ristampa PIN/PUK CIE, andare insieme con entrambe le CIE (cod. Z9ZUVLOAJ8004COOWW2QQ)", "fatto": false, "scadenza": "2026-11-30"}
+          {"nome": "Anagrafe Parterre (Cubo 1 - Q2), lun 30/11 ore 10:20: ristampa PIN/PUK CIE, andare insieme con entrambe le CIE (cod. Z9ZUVLOAJ8004COOWW2QQ)", "fatto": true, "scadenza": "2026-11-30", "data_fatto": "2026-11-30"}
         ]
       },
       {
@@ -130,12 +130,12 @@
       {
         "gruppo": "Clarinetto",
         "items": [
-          {"nome": "Trovare aule/sale prove da affittare a ore per suonare il clarinetto", "fatto": false},
-          {"nome": "Sala: Play Loud! (Firenze) – solista 5€/h, prenotabile solo in giornata", "fatto": false},
-          {"nome": "Sala: Musikalmente (Firenze, via Montegrappa) – solista 7€/h, tel. 055 436 0644", "fatto": false},
-          {"nome": "Sala: Sound System Studio (Firenze) – solista 5€/h (prezzo da verificare)", "fatto": false},
-          {"nome": "Sala: Boomker Sound (Firenze) – 15€/h, disdetta 48h", "fatto": false},
-          {"nome": "Sala: All Music! (Firenze) – sale 20/40 mq, lun-ven 15-24 (chiedere tariffa solista)", "fatto": false}
+          {"nome": "Trovare aule/sale prove da affittare a ore per suonare il clarinetto", "fatto": true, "data_fatto": "2026-12-04"},
+          {"nome": "Sala: Play Loud! (Firenze) – solista 5€/h, prenotabile solo in giornata", "fatto": true, "data_fatto": "2026-12-04"},
+          {"nome": "Sala: Musikalmente (Firenze, via Montegrappa) – solista 7€/h, tel. 055 436 0644", "fatto": true, "data_fatto": "2026-12-04"},
+          {"nome": "Sala: Sound System Studio (Firenze) – solista 5€/h (prezzo da verificare)", "fatto": true, "data_fatto": "2026-12-04"},
+          {"nome": "Sala: Boomker Sound (Firenze) – 15€/h, disdetta 48h", "fatto": true, "data_fatto": "2026-12-04"},
+          {"nome": "Sala: All Music! (Firenze) – sale 20/40 mq, lun-ven 15-24 (chiedere tariffa solista)", "fatto": true, "data_fatto": "2026-12-04"}
         ]
       }
     ],
@@ -489,6 +489,8 @@
     {"data": "2026-11-27", "categoria": "Concorsi", "sottocategoria": "Ripasso appunti", "note": "Procedimento amministrativo: allenamento su domande aperte (fasi e termini, sospensione e conseguenze del ritardo)"},
     {"data": "2026-11-28", "categoria": "Palestra/Attività fisica", "sottocategoria": "Total", "note": "Scheda A: tapis, mobilità, chest press 17kg 15x4 (mancava il disco da 2,5), leg press 50kg 15x4 progressione completata, calf 50kg 15x3, low row 40kg 15x4 'mantenere cos\u00ec' (prima volta: le 15 erano crollate due volte), hip thrust 5kg per lato 15x3 devastante, lat machine 35kg 15x2 + 30kg 15x1 partendo già stanco. Ordine della scheda cambiato: hip thrust per quinto e lat machine per ultima"},
     {"data": "2026-11-29", "categoria": "Casa", "sottocategoria": "Burocrazia", "note": "Pagata tassa concorso Coadiutore – Conservatorio di Firenze"},
-    {"data": "2026-12-03", "categoria": "Palestra/Attività fisica", "sottocategoria": "Total", "note": "Scheda B: tapis, mobilità, shoulder press 12,5kg 15x4, iperestensioni corpo libero 10x3, leg extension 17,5kg 15x4 (carico e ripetizioni su insieme), pull down 11kg a 2 carrucole 15x2 poi 8x2, leg curl 7,5kg 12 + 13x3, adductor 30kg 13x3, pulley orizzontale 35kg 15x4 consolidato, pallof press 15x3, side plank 20s x2 per lato, stretching"}
+    {"data": "2026-12-03", "categoria": "Palestra/Attività fisica", "sottocategoria": "Total", "note": "Scheda B: tapis, mobilità, shoulder press 12,5kg 15x4, iperestensioni corpo libero 10x3, leg extension 17,5kg 15x4 (carico e ripetizioni su insieme), pull down 11kg a 2 carrucole 15x2 poi 8x2, leg curl 7,5kg 12 + 13x3, adductor 30kg 13x3, pulley orizzontale 35kg 15x4 consolidato, pallof press 15x3, side plank 20s x2 per lato, stretching"},
+    {"data": "2026-11-30", "categoria": "Casa", "sottocategoria": "Burocrazia", "note": "Anagrafe Parterre: ristampa PIN/PUK CIE (mia e della mia ragazza)"},
+    {"data": "2026-12-04", "categoria": "Casa", "sottocategoria": "Spesa", "note": "Scorte emergenza: 2 confezioni da 6 bottiglie d'acqua da 1 l (12 l)"}
   ]
 }
