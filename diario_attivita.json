@@ -49,6 +49,7 @@
         "gruppo": "Scorte emergenza",
         "items": [
           {"nome": "Candele (per blackout)", "fatto": false},
+          {"nome": "Altre 2 confezioni d'acqua (6 bottiglie da 1 l)", "fatto": false},
           {"nome": "Bottiglie d'acqua di scorta", "fatto": true, "data_fatto": "2026-12-04"}
         ]
       }
