@@ -103,7 +103,7 @@
       {
         "gruppo": "Cura personale",
         "items": [
-          {"nome": "Tagliarsi i capelli", "fatto": false},
+          {"nome": "Tagliarsi i capelli – prenotato mer 16/12 ore 15:00 da Ivo e Ivan (Borgo Pinti)", "fatto": false, "scadenza": "2026-12-16"},
           {"nome": "Rasarsi la schiena", "fatto": true, "data_fatto": "2026-12-04"}
         ]
       },
@@ -492,6 +492,7 @@
     {"data": "2026-11-29", "categoria": "Casa", "sottocategoria": "Burocrazia", "note": "Pagata tassa concorso Coadiutore – Conservatorio di Firenze"},
     {"data": "2026-12-03", "categoria": "Palestra/Attività fisica", "sottocategoria": "Total", "note": "Scheda B: tapis, mobilità, shoulder press 12,5kg 15x4, iperestensioni corpo libero 10x3, leg extension 17,5kg 15x4 (carico e ripetizioni su insieme), pull down 11kg a 2 carrucole 15x2 poi 8x2, leg curl 7,5kg 12 + 13x3, adductor 30kg 13x3, pulley orizzontale 35kg 15x4 consolidato, pallof press 15x3, side plank 20s x2 per lato, stretching"},
     {"data": "2026-11-30", "categoria": "Casa", "sottocategoria": "Burocrazia", "note": "Anagrafe Parterre: ristampa PIN/PUK CIE (mia e della mia ragazza)"},
-    {"data": "2026-12-04", "categoria": "Casa", "sottocategoria": "Spesa", "note": "Scorte emergenza: 2 confezioni da 6 bottiglie d'acqua da 1 l (12 l)"}
+    {"data": "2026-12-04", "categoria": "Casa", "sottocategoria": "Spesa", "note": "Scorte emergenza: 2 confezioni da 6 bottiglie d'acqua da 1 l (12 l)"},
+    {"data": "2026-12-09", "categoria": "Casa", "sottocategoria": "Commissioni", "note": "Prenotato taglio capelli da Ivo e Ivan (Borgo Pinti), 16/12 ore 15:00"}
   ]
 }
