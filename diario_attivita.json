@@ -36,7 +36,8 @@
       {
         "gruppo": "Clarinetto",
         "items": [
-          {"nome": "Kit manutenzione e pulizia clarinetto", "fatto": false}
+          {"nome": "Kit manutenzione e pulizia clarinetto", "fatto": false},
+          {"nome": "Metodo Magnani da Ceccherini", "fatto": false, "scadenza": "2026-12-09"}
         ]
       },
       {
@@ -118,6 +119,8 @@
         "items": [
           {"nome": "Ritirare il Rosanta in farmacia", "fatto": true, "data_fatto": "2026-11-27"},
           {"nome": "Ritirare contanti (circa 250 €)", "fatto": false},
+          {"nome": "Sistemare un po' casa", "fatto": false, "scadenza": "2026-12-09"},
+          {"nome": "Spesa", "fatto": false, "scadenza": "2026-12-09"},
           {"nome": "Prenotare appuntamento al Comune per ristampa PIN/PUK della CIE (mia e della mia ragazza)", "fatto": true, "data_fatto": "2026-11-22"},
           {"nome": "Anagrafe Parterre (Cubo 1 - Q2), lun 30/11 ore 10:20: ristampa PIN/PUK CIE, andare insieme con entrambe le CIE (cod. Z9ZUVLOAJ8004COOWW2QQ)", "fatto": true, "scadenza": "2026-11-30", "data_fatto": "2026-11-30"}
         ]
@@ -141,7 +144,9 @@
           {"nome": "Intonazione e imboccatura: note centrali alte", "fatto": false},
           {"nome": "Intonazione e imboccatura: registro acuto e sovracuto", "fatto": false},
           {"nome": "Cercare video YouTube su intonazione e imboccatura del clarinetto", "fatto": false},
-          {"nome": "Ripassare l'abc della teoria musicale (quello che serve per suonare)", "fatto": false}
+          {"nome": "Ripassare l'abc della teoria musicale (quello che serve per suonare)", "fatto": false},
+          {"nome": "Suonare clarinetto un'oretta a casa", "fatto": false, "scadenza": "2026-12-09"},
+          {"nome": "Valutare un po' di sala prove (oggi)", "fatto": false, "scadenza": "2026-12-09"}
         ]
       }
     ],
