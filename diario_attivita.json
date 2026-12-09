@@ -136,7 +136,12 @@
           {"nome": "Sala: Musikalmente (Firenze, via Montegrappa) – solista 7€/h, tel. 055 436 0644", "fatto": true, "data_fatto": "2026-12-04"},
           {"nome": "Sala: Sound System Studio (Firenze) – solista 5€/h (prezzo da verificare)", "fatto": true, "data_fatto": "2026-12-04"},
           {"nome": "Sala: Boomker Sound (Firenze) – 15€/h, disdetta 48h", "fatto": true, "data_fatto": "2026-12-04"},
-          {"nome": "Sala: All Music! (Firenze) – sale 20/40 mq, lun-ven 15-24 (chiedere tariffa solista)", "fatto": true, "data_fatto": "2026-12-04"}
+          {"nome": "Sala: All Music! (Firenze) – sale 20/40 mq, lun-ven 15-24 (chiedere tariffa solista)", "fatto": true, "data_fatto": "2026-12-04"},
+          {"nome": "Intonazione e imboccatura: note centrali basse", "fatto": false},
+          {"nome": "Intonazione e imboccatura: note centrali alte", "fatto": false},
+          {"nome": "Intonazione e imboccatura: registro acuto e sovracuto", "fatto": false},
+          {"nome": "Cercare video YouTube su intonazione e imboccatura del clarinetto", "fatto": false},
+          {"nome": "Ripassare l'abc della teoria musicale (quello che serve per suonare)", "fatto": false}
         ]
       }
     ],
