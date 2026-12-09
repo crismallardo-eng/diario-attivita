@@ -85,7 +85,7 @@
           {"nome": "Il Latini", "fatto": false},
           {"nome": "Konnubio", "fatto": false},
           {"nome": "Cibrèino", "fatto": false},
-          {"nome": "L'Ortone", "fatto": false},
+          {"nome": "L'Ortone", "fatto": true, "data_fatto": "2026-12-08"},
           {"nome": "Io Osteria Personale", "fatto": false},
           {"nome": "Cucina", "fatto": false},
           {"nome": "Podere 39", "fatto": false},
@@ -493,6 +493,7 @@
     {"data": "2026-12-03", "categoria": "Palestra/Attività fisica", "sottocategoria": "Total", "note": "Scheda B: tapis, mobilità, shoulder press 12,5kg 15x4, iperestensioni corpo libero 10x3, leg extension 17,5kg 15x4 (carico e ripetizioni su insieme), pull down 11kg a 2 carrucole 15x2 poi 8x2, leg curl 7,5kg 12 + 13x3, adductor 30kg 13x3, pulley orizzontale 35kg 15x4 consolidato, pallof press 15x3, side plank 20s x2 per lato, stretching"},
     {"data": "2026-11-30", "categoria": "Casa", "sottocategoria": "Burocrazia", "note": "Anagrafe Parterre: ristampa PIN/PUK CIE (mia e della mia ragazza)"},
     {"data": "2026-12-04", "categoria": "Casa", "sottocategoria": "Spesa", "note": "Scorte emergenza: 2 confezioni da 6 bottiglie d'acqua da 1 l (12 l)"},
-    {"data": "2026-12-09", "categoria": "Casa", "sottocategoria": "Commissioni", "note": "Prenotato taglio capelli da Ivo e Ivan (Borgo Pinti), 16/12 ore 15:00"}
+    {"data": "2026-12-09", "categoria": "Casa", "sottocategoria": "Commissioni", "note": "Prenotato taglio capelli da Ivo e Ivan (Borgo Pinti), 16/12 ore 15:00"},
+    {"data": "2026-12-08", "categoria": "Outdoor", "sottocategoria": "Ristoranti", "note": "Pranzo anniversario da L'Ortone: maialino CBT molto buono, maltagliati al cinghiale un po' meno, cheesecake al cioccolato buona ma pesante. Prossima volta provare cervo o fiorentina"}
   ]
 }
